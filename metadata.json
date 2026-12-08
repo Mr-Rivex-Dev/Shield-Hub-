@@ -1,0 +1,6 @@
+{
+  "name": "Shield Hub",
+  "description": "Multi-engine AI hub connecting Gemini, custom REST API AI models, and locally imported on-device models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
